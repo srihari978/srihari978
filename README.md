@@ -135,11 +135,11 @@ Passionate Java Backend Developer with a strong foundation in designing scalable
 
 # 📈 GitHub Stats
 
-![Srihari's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
+[![Srihari's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)](https://github-readme-stats.vercel.app/api?username=srihari978&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)](https://github-readme-stats.vercel.app/api/top-langs/?username=srihari978&layout=compact)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME)
+[![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME)](https://streak-stats.demolab.com?user=srihari978)
 
 ---
 
