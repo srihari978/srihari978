@@ -6,8 +6,8 @@ Passionate Java Backend Developer with a strong foundation in designing scalable
 
 - 🔭 Currently working on **Spring Boot Microservices**
 - 🌱 Learning **System Design, Kubernetes, Kafka, Redis**
-- 💻 Solved **300+ DSA Problems** on LeetCode & GeeksforGeeks
-- 📫 Reach me: your-email@example.com
+- 💻 Solved **500+ DSA Problems** on LeetCode & GeeksforGeeks
+- 📫 Reach me: kosurusrihari5@gmail.com
 - 💼 Open to **Software Engineer / Java Backend Developer** opportunities
 
 ---
@@ -126,7 +126,7 @@ Passionate Java Backend Developer with a strong foundation in designing scalable
 
 # 🏆 Achievements
 
-- ✅ Solved **300+ DSA Problems**
+- ✅ Solved **500+ DSA Problems**
 - ✅ Built Multiple Spring Boot Projects
 - ✅ Developed REST APIs
 - ✅ Hands-on with Docker & Microservices
@@ -145,8 +145,7 @@ Passionate Java Backend Developer with a strong foundation in designing scalable
 
 # 🤝 Connect with Me
 
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-- LeetCode: https://leetcode.com/YOUR_USERNAME
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- GeeksforGeeks: https://auth.geeksforgeeks.org/user/YOUR_USERNAME
-- Email: your-email@example.com
+- LinkedIn:https://www.linkedin.com/in/harik846506582812112123/
+- LeetCode: https://leetcode.com/u/srihari700/
+- GeeksforGeeks:https://www.geeksforgeeks.org/profile/kosurusr3mqq?tab=activity
+- Email: kosurusrihari5@gmail.com
